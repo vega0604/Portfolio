@@ -20,7 +20,7 @@ export const PROJECTS = [
     {
         name: 'Hunch',
         description: 'A risk anaysis tool that tells security teams what to fix first | Datathon IBM Track Winner 🏆',
-        repo: '',
+        repo: 'https://github.com/vega0604/Datathon-2026',
         link: 'https://www.trustthehunch.wiki',
         start_date: new Date(2026, 11),
         end_date: null,
@@ -33,7 +33,7 @@ export const PROJECTS = [
         name: '404cast',
         description: 'GeoGuessr but for guessing kidnapping odds in Toronto',
         repo: 'https://github.com/vega0604/404cast',
-        link: 'https://www.404cast.com/',
+        link: 'https://devpost.com/software/404cast',
         start_date: new Date(2025, 6),
         end_date: null,
         status: STATUS.IN_PROGRESS,
@@ -45,7 +45,7 @@ export const PROJECTS = [
         name: 'BearTracks',
         description: 'Interactive 3D map of the Sheridan campuses | Hackville 1st 🏆',
         repo: 'https://github.com/vega0604/BearTracks',
-        link: 'https://www.beartracks.tech/',
+        link: 'https://bear-tracks.vercel.app/',
         start_date: new Date(2025, 0),
         end_date: null,
         status: STATUS.IN_PROGRESS,
@@ -76,17 +76,5 @@ export const PROJECTS = [
         type: PROJECT_TYPE.CONTRACT,
         tech_stack: [TOOLS.REACT, TOOLS.EXPRESS, TOOLS.NODE],
         collaborators: [COLLABORATORS['aleks']]
-    },
-    {
-        name: 'GitMania',
-        description: 'Educational game for learning Git',
-        repo: 'https://github.com/vega0604/GitMania',
-        link: 'https://devpost.com/software/gitmania',
-        start_date: new Date(2024, 0),
-        end_date: null,
-        status: STATUS.IN_PROGRESS,
-        type: PROJECT_TYPE.PERSONAL,
-        tech_stack: [TOOLS.HTML, TOOLS.CSS, TOOLS.JS, TOOLS.PIXI],
-        collaborators: [COLLABORATORS['iman'], COLLABORATORS['emily'], COLLABORATORS['audrey']]
     }
 ];
