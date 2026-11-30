@@ -1,0 +1,35 @@
+.card {
+  --sel-gap: 8px;
+  --sel-len: 14px;
+  position: relative;
+  height: 100%;
+  padding: 0 var(--shadow) var(--shadow) 0;
+}
+
+.shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: var(--shadow);
+  bottom: var(--shadow);
+  transform: translate(var(--shadow), var(--shadow));
+  background: var(--blue);
+}
+
+.frame {
+  position: relative;
+  height: 100%;
+  padding: 4px;
+  background: var(--white);
+}
+
+.face {
+  height: 100%;
+  background: var(--card);
+}
+
+@media (forced-colors: active) {
+  .face {
+    border: 2px solid CanvasText;
+  }
+}

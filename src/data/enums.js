@@ -17,7 +17,17 @@ export const TOOLS = Object.freeze({
     HTML: 'HTML',
     CSS: 'CSS',
     JS: 'Javascript',
-    PIXI: 'PixiJS'
+    PIXI: 'PixiJS',
+    PYTHON: 'Python',
+    FASTAPI: 'FastAPI',
+    POSTGRESQL: 'PostgreSQL',
+    FLASK: 'Flask',
+    NEXTJS: 'NextJS',
+    TAILWIND: 'TailwindCSS',
+    WATSON: 'IBM Watson',
+    OPENAI: 'OpenAI',
+    VITE: 'Vite',
+    TYPESCRIPT: 'Typescript'
 });
 
 export const STATUS = Object.freeze({

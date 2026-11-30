@@ -1,0 +1,24 @@
+:root {
+  /* colour */
+  --bg: #0E1631;
+  --card: #18244D;
+  --white: #F2F5FF;
+  --blue: #3D63DD;
+  --sub: #C9D3F5;
+  --muted: #A3B1E0;
+  --link: #9DB8FF;
+  --text: #F2F5FF;
+  --focus: #9DB8FF;
+  --grid: #1A2752;
+  --rule: #33447A;
+
+  /* type */
+  --font-display: 'Pixelify Sans', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-mono: 'Atkinson Hyperlegible Mono', ui-monospace, monospace;
+
+  /* layout */
+  --gutter: clamp(16px, 4vw, 40px);
+  --content: 72rem;
+  --section-gap: clamp(72px, 10vw, 112px);
+}

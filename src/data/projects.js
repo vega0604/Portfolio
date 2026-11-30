@@ -18,6 +18,18 @@ typedef PROJECT = {
 
 export const PROJECTS = [
     {
+        name: 'Hunch',
+        description: 'A risk anaysis tool that tells security teams what to fix first | Datathon IBM Track Winner 🏆',
+        repo: '',
+        link: 'https://www.trustthehunch.wiki',
+        start_date: new Date(2026, 11),
+        end_date: null,
+        status: STATUS.COMPLETE,
+        type: PROJECT_TYPE.PERSONAL,
+        tech_stack: [TOOLS.REACT, TOOLS.PYTHON, TOOLS.FASTAPI, TOOLS.WATSON],
+        collaborators: [COLLABORATORS['mikaela'], COLLABORATORS['anya']]
+    },
+    {
         name: '404cast',
         description: 'GeoGuessr but for guessing kidnapping odds in Toronto',
         repo: 'https://github.com/vega0604/404cast',
@@ -65,66 +77,6 @@ export const PROJECTS = [
         tech_stack: [TOOLS.REACT, TOOLS.EXPRESS, TOOLS.NODE],
         collaborators: [COLLABORATORS['aleks']]
     },
-    {
-        name: 'Concord',
-        description: 'Enterprise communications platform',
-        repo: null,
-        link: null,
-        start_date: new Date(2024, 8),
-        end_date: null,
-        status: STATUS.IN_PROGRESS,
-        type: PROJECT_TYPE.ACADEMIC,
-        tech_stack: [TOOLS.ASP_NET, TOOLS.SIGNALR, TOOLS.JQUERY],
-        collaborators: [COLLABORATORS['ahmad'], COLLABORATORS['brandyn']]
-    },
-    {
-        name: 'PulsePoint',
-        description: 'Blockchain EMR solution to emergency room off-loading',
-        repo: 'https://github.com/ShazebA/PulsePoint',
-        link: 'https://devpost.com/software/pulsepoint',
-        start_date: new Date(2024, 1),
-        end_date: null,
-        status: STATUS.IN_PROGRESS,
-        type: PROJECT_TYPE.PERSONAL,
-        tech_stack: [TOOLS.REACT, TOOLS.EXPRESS, TOOLS.NODE, TOOLS.MONGODB, TOOLS.HEDERA],
-        collaborators: [COLLABORATORS['aleks'], COLLABORATORS['shazeb']]
-    },
-    {
-        name: 'UTMC',
-        description: 'University of Toronto Minecraft\'s official website.',
-        repo: null,
-        link: 'https://uoftminecraft.ca/',
-        start_date: new Date(2024, 1),
-        end_date: new Date(2024, 8),
-        status: STATUS.COMPLETE,
-        type: PROJECT_TYPE.PERSONAL,
-        tech_stack: [TOOLS.REACT, TOOLS.R3FIBRE],
-        collaborators: [COLLABORATORS['aleks']]
-    },
-    {
-        name: 'Life',
-        description: 'Conway\'s Game of Life simulator',
-        repo: null,
-        link: null,
-        start_date: new Date(2023, 0),
-        end_date: new Date(2023, 3),
-        status: STATUS.COMPLETE,
-        type: PROJECT_TYPE.ACADEMIC, 
-        tech_stack: [TOOLS.DOTNET_MAUI],
-        collaborators: [COLLABORATORS['ahmad'], COLLABORATORS['nazik']]
-    },
-    // {
-    //     name: 'Blitzgrade',
-    //     description: 'AI-powered study platform',
-    //     repo: null,
-    //     link: 'https://blitzgrade.vercel.app/',
-    //     start_date: new Date(2024, 3),
-    //     end_date: null,
-    //     status: STATUS.IN_PROGRESS,
-    //     type: PROJECT_TYPE.PERSONAL,
-    //     tech_stack: [TOOLS.REACT, TOOLS.EXPRESS, TOOLS.NODE, TOOLS.MONGODB, TOOLS.AUTH0],
-    //     collaborators: [COLLABORATORS['aleks'], COLLABORATORS['anya']]
-    // },
     {
         name: 'GitMania',
         description: 'Educational game for learning Git',

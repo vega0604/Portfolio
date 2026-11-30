@@ -1,0 +1,34 @@
+/* Shrinks to the stack when collapsed. The 16px of padding keeps hover corners and shadows visible;
+   overflow: clip (not hidden) never creates a scroll area, so no extra scrollbar can appear. */
+.clip {
+  box-sizing: content-box;       /* height is the stack's height; the padding sits outside it */
+  margin: -16px;
+  padding: 16px;
+  overflow: clip;
+}
+
+.list {
+  position: relative;
+  display: grid;
+  grid-auto-rows: 1fr;           /* every card in the list is the same height, so stacks stay even */
+}
+
+.column {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 28px 24px;
+}
+
+.item {
+  position: relative;
+  display: grid;
+}
+
+/* tucked under the top card while collapsed: no hover, no corner selection */
+.tucked {
+  pointer-events: none;
+}

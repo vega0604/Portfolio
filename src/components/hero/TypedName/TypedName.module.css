@@ -1,0 +1,35 @@
+.name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 10vw, 6rem);
+  line-height: 1.05;
+}
+
+.word {
+  white-space: nowrap;
+}
+
+/* 0% hidden, then fully visible from 1% on, so every letter ends solid (no rounding back to 0). */
+@keyframes appear {
+  0% { opacity: 0; }
+  1%, 100% { opacity: 1; }
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.letter {
+  animation: appear .05s linear both;
+  animation-delay: calc(.15s + var(--i) * 65ms);
+}
+
+.cursor {
+  display: inline-block;
+  width: .42em;
+  height: .72em;
+  margin-left: .08em;
+  background: var(--link);
+  animation: appear .05s linear both, blink 1s steps(1) 5;
+  animation-delay: calc(.15s + var(--i) * 65ms);
+}

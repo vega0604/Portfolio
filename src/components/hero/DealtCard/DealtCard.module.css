@@ -1,0 +1,63 @@
+.dealt {
+  flex: 0 0 auto;
+  width: clamp(190px, 24vw, 260px);
+  margin: 0 auto;
+  animation: deal .8s .2s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.dealt:hover {
+  --logo-fill: var(--white);       /* lights up the laptop logo in the portrait */
+}
+
+.table {
+  position: relative;
+}
+
+.card {
+  --sel-gap: 10px;
+  --sel-len: 18px;
+}
+
+.art {
+  padding: 7%;
+}
+
+/* face down: checkered pixel back, same footprint as the front (minus the shadow) */
+.back {
+  position: absolute;
+  inset: 0 12px 12px 0;
+  padding: 4px;
+  background: var(--white);
+  transform: scaleX(0);
+  animation: back .56s .85s linear both;
+}
+
+.pattern {
+  height: 100%;
+  background: repeating-conic-gradient(var(--blue) 0 25%, var(--card) 0 50%) 0 0 / 16px 16px;
+}
+
+.front {
+  animation: front .56s .85s linear both;
+}
+
+@keyframes deal {
+  from { transform: translate(48px, 140px) rotate(16deg); opacity: 0; }
+  35% { opacity: 1; }
+  to { transform: none; opacity: 1; }
+}
+
+/* the back folds away (ease-in), then the front unfolds (ease-out): one continuous turn */
+@keyframes back {
+  0% { transform: scaleX(1); animation-timing-function: cubic-bezier(.55, 0, 1, .45); }
+  50%, 100% { transform: scaleX(0); }
+}
+
+@keyframes front {
+  0%, 50% { transform: scaleX(0); animation-timing-function: cubic-bezier(0, .55, .45, 1); }
+  100% { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back { display: none; }
+}

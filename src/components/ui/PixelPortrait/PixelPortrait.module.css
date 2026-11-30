@@ -1,0 +1,19 @@
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.logo {
+  transition: fill .2s steps(2);
+}
+
+@keyframes blink {
+  0%, 90% { opacity: 1; }
+  91%, 97% { opacity: 0; }
+}
+
+.eye {
+  fill: var(--card);
+  animation: blink 3.5s 2s steps(1) 3;
+}

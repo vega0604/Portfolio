@@ -1,0 +1,42 @@
+.footer {
+  padding: 0 var(--gutter) 40px;
+}
+
+.inner {
+  max-width: var(--content);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 24px;
+  border-top: 4px dashed var(--rule);
+}
+
+.copyright {
+  color: var(--muted);
+  text-transform: uppercase;       /* uppercase in CSS, not the source, so screen readers don't spell it out */
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--white);
+  overflow-wrap: anywhere;
+}

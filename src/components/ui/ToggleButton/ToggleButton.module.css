@@ -1,0 +1,17 @@
+.toggle {
+  --sel-len: 8px;
+  --sel-w: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 14px;
+  background: var(--card);
+  color: var(--white);
+  border: 3px solid var(--white);
+  border-radius: 0;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: .9375rem;
+  cursor: pointer;
+}

@@ -1,0 +1,38 @@
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.text {
+  flex: 1 1 360px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.label {
+  color: var(--link);
+  text-transform: uppercase;       /* uppercase in CSS, not the source, so screen readers don't spell it out */
+  animation: fade-up .4s .05s steps(4) both;
+}
+
+.intro {
+  max-width: 34rem;
+  font-size: clamp(1.0625rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--sub);
+  animation: fade-up .4s var(--after) steps(4) both;
+}
+
+.cta {
+  animation: fade-up .4s calc(var(--after) + .2s) steps(4) both;
+}

@@ -49,5 +49,10 @@ export const COLLABORATORS = Object.freeze({
         name: 'Audrey Man',
         portfolio: null,
         github: 'https://github.com/MornTHEMorning'
+    },
+    'mikaela': {
+        name: 'Mikaela',
+        portfolio: 'https://www.masmikaela.design/',
+        github: 'https://github.com/mikimikiowe'
     }
 });

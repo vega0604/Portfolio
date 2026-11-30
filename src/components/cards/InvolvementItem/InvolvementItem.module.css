@@ -1,0 +1,18 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 16px;
+  border-left: 4px solid var(--blue);
+}
+
+.title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--sub);
+}

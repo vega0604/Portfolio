@@ -1,0 +1,112 @@
+/*
+.sel: corner-only selection box, shown on hover and keyboard focus.
+Tune per element with:
+  --sel-gap     resting distance outside the box (negative = inside)
+  --sel-travel  extra distance the corners zoom in from
+  --sel-len     corner arm length
+  --sel-w       line width
+*/
+.sel {
+  position: relative;
+  --sel-gap: 6px;
+  --sel-travel: 12px;
+  --sel-len: 12px;
+  --sel-w: 4px;
+  --sel-color: var(--white);
+  --sel-speed: .15s;
+}
+
+.sel::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  inset: calc(-1 * (var(--sel-gap) + var(--sel-travel)));
+  background:
+    linear-gradient(var(--sel-color), var(--sel-color)) 0 0 / var(--sel-len) var(--sel-w),
+    linear-gradient(var(--sel-color), var(--sel-color)) 0 0 / var(--sel-w) var(--sel-len),
+    linear-gradient(var(--sel-color), var(--sel-color)) 100% 0 / var(--sel-len) var(--sel-w),
+    linear-gradient(var(--sel-color), var(--sel-color)) 100% 0 / var(--sel-w) var(--sel-len),
+    linear-gradient(var(--sel-color), var(--sel-color)) 0 100% / var(--sel-len) var(--sel-w),
+    linear-gradient(var(--sel-color), var(--sel-color)) 0 100% / var(--sel-w) var(--sel-len),
+    linear-gradient(var(--sel-color), var(--sel-color)) 100% 100% / var(--sel-len) var(--sel-w),
+    linear-gradient(var(--sel-color), var(--sel-color)) 100% 100% / var(--sel-w) var(--sel-len);
+  background-repeat: no-repeat;
+  transition:
+    top var(--sel-speed) ease-in-out,
+    right var(--sel-speed) ease-in-out,
+    bottom var(--sel-speed) ease-in-out,
+    left var(--sel-speed) ease-in-out,
+    opacity var(--sel-speed) ease-in-out;
+}
+
+.sel:hover::after,
+.sel:focus-within::after,
+.sel:focus-visible::after {
+  opacity: 1;
+  inset: calc(-1 * var(--sel-gap));
+}
+
+/* .px: stepped "pixel" corners, 4px steps. */
+.px {
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px,
+    calc(100% - 4px) 8px, 100% 8px, 100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px),
+    calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%, 8px 100%,
+    8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px),
+    0 8px, 4px 8px, 4px 4px, 8px 4px
+  );
+}
+
+/* .reveal: slides up into place as it scrolls into view (where supported). */
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(48px) rotate(-4deg); }
+  to { opacity: 1; transform: none; }
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 70%;
+    animation-timing-function: steps(5);
+  }
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Skip link: hidden until it receives keyboard focus, then shown at the top left. */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 12px 18px;
+  background: var(--white);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}

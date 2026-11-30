@@ -1,0 +1,56 @@
+
+/*
+Hero card art, 34 x 46 grid. One character per pixel:
+  .  empty (card background)     W  white
+  L  light blue                  M  mid blue
+  E  eye (blinks)                S  laptop logo (lights up on hover)
+*/
+
+export const PORTRAIT = [
+    '..................................',
+    '.WWW..............................',
+    '.W................................',
+    '.WWW..............................',
+    '...W..............................',
+    '.WWW..............................',
+    '..............LLMLLL..............',
+    '.............LLLLMLLL.............',
+    '..W.........LMLLLLMLLL............',
+    '.WWW.......LLWWWWWWWWLL...........',
+    'WWWWW......LLWWWWWWWWLL...........',
+    'WWWWW......WLLLWWWWLLLW...........',
+    '..W.......WWWWWWWWWWWWWW..........',
+    '.WWW......LWWEEWWWWEEWWL..........',
+    '..........WWWWWWWWWWWWWW..........',
+    '...........WWWWWLWWWWWW...........',
+    '...........WWWWWLLWWWWW...........',
+    '............WWWWWWWWWW............',
+    '.............WWLLLLWW.............',
+    '..............WWWWWW..............',
+    '...............WWWW...............',
+    '.............MMLLLLMM.............',
+    '.............MLWWWWLM.............',
+    '............LMMMMMMMML............',
+    '..........LLLLLWLLWLLLLL..........',
+    '........LLLLLLLWLLWLLLLLLL........',
+    '.......LLLLLLLLWLLWLLLLLLLL.......',
+    '.......LWWWWWWWWWWWWWWWWWWL.......',
+    '.......LWMMMMMMMMMMMMMMMMWL.......',
+    '.......LWMMMMMMMSSMMMMMMMWL.......',
+    '.......LWMMMMMMSSSSMMMMMMWL.......',
+    '.......LWMMMMMSSSSSSMMMMMWL.......',
+    '.......LWMMMMMSSSSSSMMMMMWL...WWW.',
+    '.......LWMMMMMMMSSMMMMMMMWL....W..',
+    '........WMMMMMMSSSSMMMMMMW...WWWWW',
+    '........WMMMMMMMMMMMMMMMMW...WWWWW',
+    '........WMMMMMMMMMMMMMMMMW....WWW.',
+    '........WWWWWWWWWWWWWWWWWW.....W..',
+    '.......WWWWWWWWWWWWWWWWWWWW.......',
+    '........LLLLLLLLLLLLLLLLLL........',
+    '...............................W..',
+    '..............................W.W.',
+    '..............................W.W.',
+    '..............................W.W.',
+    '..............................W.W.',
+    '..................................',
+];
